@@ -1,3 +1,3 @@
-Welcome to the cpython wiki!
-## https://github.com/python/cpython/blob/3.12/Lib/bisect.py
-### what does "insort" mean ? Is it a typo?
+# my modification:
+## 1. in branch "my-version", I add comments to analyse the correctness of bisect_right() and bisect_left() in the following file:
+### https://github.com/OccupyMars2025/cpython/blob/my-version/Lib/bisect.py
