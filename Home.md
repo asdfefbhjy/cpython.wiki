@@ -1,3 +1,5 @@
+# https://discuss.python.org/
+
 # (2024/1/16)when searching a sorted array using methods like binary search,  it's not obvious about which index to return, should I return low, or "low + 1", or "high - 1",  how to reason about the return value ?
 # Solution:  see the comments of bisect_right() and bisect_left() in the following file:
 ### https://github.com/OccupyMars2025/dengjunhui-data-structure-cpp-source-code/blob/main/src/Vector/bisect_from_python.py
