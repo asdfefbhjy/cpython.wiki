@@ -1,3 +1,4 @@
+# my branch: https://github.com/OccupyMars2025/cpython/tree/my_playground_20240502
 # https://discuss.python.org/
 
 # (2024/1/16)when searching a sorted array using methods like binary search,  it's not obvious about which index to return, should I return low, or "low + 1", or "high - 1",  how to reason about the return value ?
