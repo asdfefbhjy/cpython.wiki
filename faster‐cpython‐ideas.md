@@ -1,0 +1,1 @@
+## https://github.com/OccupyMars2025/faster-cpython-ideas
